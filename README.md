@@ -15,7 +15,6 @@ CWWKC0452I: The Liberty server process resumed operation from a checkpoint
 References:
 
 - [Open Liberty InstantOn](https://openliberty.io/docs/latest/instanton.html)
-- [IBM: Liberty InstantOn on OpenShift](https://community.ibm.com/community/user/blogs/tam-dinh/2024/09/09/liberty-instanton-on-ocp)
 
 ## What you need
 
